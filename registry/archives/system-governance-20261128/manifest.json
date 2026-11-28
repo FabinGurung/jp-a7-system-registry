@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-28",
+  "scope": "Governance continuation V000001",
+  "pre_commit": "a4be0f3c2aa3dfde49fc69d44466845e11f44edd",
+  "post_content_commit": "db6d4164eeb75e2a5195e1d8951ed8d9de255900",
+  "retention": "Exact PRE and POST bytes preserved by immutable Git commits and blob IDs; no source file deleted.",
+  "files": [
+    {
+      "path": "site/governance.html",
+      "pre_git_blob": "c0bc18a7f975570bdc11e2ea66688ce8df69513b",
+      "post_git_blob": "c79493490f34310ab75e1ee2dc80463f5d80fa65"
+    },
+    {
+      "path": "site/index.html",
+      "pre_git_blob": "f570b951f1e4f0956e253861acf9e7032cea664d",
+      "post_git_blob": "82ea8a8e06f4b3fb5d90652fcf418599ded5016a"
+    },
+    {
+      "path": "site/repository-status.html",
+      "pre_git_blob": "665d9b3cc3c351c5a1ddad50145a8c54ad812680",
+      "post_git_blob": "fe5d34737f71abc1c67c6720c08c89a8c776f9ca"
+    },
+    {
+      "path": "site/memory-wall.html",
+      "pre_git_blob": "df686161dd46ff9c4176fc7b6fc7cad0f03b7668",
+      "post_git_blob": "2096d94c24a2ff7bcb20ed1cce4ac29cf4b75d92"
+    },
+    {
+      "path": "site/assets/a7-site-shell.js",
+      "pre_git_blob": "649aeb8fec389cb87b84db93aa7e1cc1d33165c5",
+      "post_git_blob": "2d2c4ac84458abd7fa5bca01bf78864c4e9f5211"
+    },
+    {
+      "path": ".github/workflows/validate-registry.yml",
+      "pre_git_blob": "2ce4f33391ba8f7cd5b81ab77d1164425f774e20",
+      "post_git_blob": "e26f504fc912d83f31b0d39f27bc2727d192fb93"
+    },
+    {
+      "path": ".github/workflows/deploy-a7-pages.yml",
+      "pre_git_blob": "d530f4efacf60216a19eaab15c08f0186a63e6e2",
+      "post_git_blob": "17a57192bbd72b122e5c664694e08e2a3bf4ea46"
+    }
+  ],
+  "private_source_identifiers_published": false,
+  "qa": "Pending PR checks"
+}

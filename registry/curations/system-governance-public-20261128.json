@@ -1,0 +1,260 @@
+{
+  "schema": "a7-public-governance-snapshot/1",
+  "observed_date": "2026-11-28",
+  "source_version": "V000001",
+  "source_type": "Authorized native Google Sheet readback, selected public-safe fields",
+  "refresh_mode": "DATED_MANUAL_PROJECTION",
+  "private_source_links_omitted": true,
+  "exact_revision_parity_verified_count": 0,
+  "prompts": [
+    {
+      "topic": "Master governance",
+      "owner": "A7",
+      "purpose": "System-wide authority and continuation",
+      "scope": "All",
+      "version": "V000001",
+      "effective_date": "2026-11-28",
+      "status": "LIVE — entire document"
+    },
+    {
+      "topic": "External AI onboarding",
+      "owner": "A7 / Study Hub",
+      "purpose": "Portable AI continuation",
+      "scope": "All; extraction",
+      "version": "V000001",
+      "effective_date": "2026-11-28",
+      "status": "LIVE — section 6; master sections 1, 9"
+    },
+    {
+      "topic": "Four-in-one PDF extraction",
+      "owner": "Study Hub / A7",
+      "purpose": "Page-level evidence and routing",
+      "scope": "Research Lab; Study Hub; Estimation",
+      "version": "V000001",
+      "effective_date": "2026-11-28",
+      "status": "LIVE — entire document"
+    },
+    {
+      "topic": "Drive intake and classification",
+      "owner": "A7",
+      "purpose": "Preserve identities and custody",
+      "scope": "All",
+      "version": "V000001",
+      "effective_date": "2026-11-28",
+      "status": "LIVE — section 4"
+    },
+    {
+      "topic": "Docs and Sheets normalization",
+      "owner": "A7 / owner",
+      "purpose": "Preserve editable truth; adapt importers",
+      "scope": "All",
+      "version": "V000001",
+      "effective_date": "2026-11-28",
+      "status": "LIVE — section 4"
+    },
+    {
+      "topic": "GitHub and Actions synchronization",
+      "owner": "A7 / owner",
+      "purpose": "Independent source and deployment evidence",
+      "scope": "All",
+      "version": "V000001",
+      "effective_date": "2026-11-28",
+      "status": "LIVE — section 5"
+    },
+    {
+      "topic": "Pages publication",
+      "owner": "A7 / owner",
+      "purpose": "Human-facing, public-safe presentation",
+      "scope": "All",
+      "version": "V000001",
+      "effective_date": "2026-11-28",
+      "status": "LIVE — section 7"
+    },
+    {
+      "topic": "Engineering and numerical QA",
+      "owner": "Domain owners",
+      "purpose": "Units, equations, provenance and review",
+      "scope": "Engineering; research",
+      "version": "V000001",
+      "effective_date": "2026-11-28",
+      "status": "LIVE baseline; specialist methods remain owner-controlled"
+    },
+    {
+      "topic": "Version control and archival",
+      "owner": "A7",
+      "purpose": "Stable IDs; PRE/POST; rollback",
+      "scope": "All",
+      "version": "V000001",
+      "effective_date": "2026-11-28",
+      "status": "LIVE — section 6"
+    },
+    {
+      "topic": "Thread continuation and handover",
+      "owner": "A7 / owner",
+      "purpose": "Durable checkpoint",
+      "scope": "All",
+      "version": "V000001",
+      "effective_date": "2026-11-28",
+      "status": "LIVE — sections 1, 6, 9"
+    },
+    {
+      "topic": "Repository-specific system prompts",
+      "owner": "Each owner",
+      "purpose": "Locate and register existing original prompts",
+      "scope": "10 repositories",
+      "version": "",
+      "effective_date": "",
+      "status": "OPEN — individual discovery and deduplication"
+    },
+    {
+      "topic": "Existing Memory Wall version-control rules",
+      "owner": "A7",
+      "purpose": "Retain earlier governance source",
+      "scope": "All",
+      "version": "V000001",
+      "effective_date": "2026-10-27",
+      "status": "Historical HTML reference; no new duplicate Doc"
+    }
+  ],
+  "synchronization": [
+    {
+      "repository": "jp-a7-system-registry",
+      "github": "https://github.com/FabinGurung/jp-a7-system-registry",
+      "workflow": "Pages Visualization",
+      "run": "https://github.com/FabinGurung/jp-a7-system-registry/actions/runs/46149891093",
+      "pages": "https://fabingurung.github.io/jp-a7-system-registry/",
+      "observed": "Registry build and deployment passed",
+      "next": "New prompt register import not connected",
+      "date": "2026-11-28",
+      "revision_parity": "NOT VERIFIED"
+    },
+    {
+      "repository": "jp-site-operations",
+      "github": "https://github.com/FabinGurung/jp-site-operations",
+      "workflow": "Operations static publication",
+      "run": "https://github.com/FabinGurung/jp-site-operations/actions/runs/46086292847",
+      "pages": "https://fabingurung.github.io/jp-site-operations/",
+      "observed": "Validate, deploy and served-page readback passed",
+      "next": "Static run does not prove latest Docs/Sheets import; historical semantic 403 needs recheck",
+      "date": "2026-11-28",
+      "revision_parity": "NOT VERIFIED"
+    },
+    {
+      "repository": "jp-field-desk-library",
+      "github": "https://github.com/FabinGurung/jp-field-desk-library",
+      "workflow": "Desk Resources — Drive Link Publisher",
+      "run": "https://github.com/FabinGurung/jp-field-desk-library/actions/runs/46119087242",
+      "pages": "https://fabingurung.github.io/jp-field-desk-library/",
+      "observed": "WIF auth, Sheet read, deployment and served-page readback passed",
+      "next": "Exact latest source revision parity open",
+      "date": "2026-11-28",
+      "revision_parity": "NOT VERIFIED"
+    },
+    {
+      "repository": "jp-estimating-and-boq",
+      "github": "https://github.com/FabinGurung/jp-estimating-and-boq",
+      "workflow": "Deploy research website",
+      "run": "https://github.com/FabinGurung/jp-estimating-and-boq/actions/runs/46094605081",
+      "pages": "https://fabingurung.github.io/jp-estimating-and-boq/",
+      "observed": "Auth, source index, rates, reinforcement/guide read and deployment passed",
+      "next": "Vendor/contractor/income reads skipped; exact revision parity open",
+      "date": "2026-11-28",
+      "revision_parity": "NOT VERIFIED"
+    },
+    {
+      "repository": "jp-scheduling-resources-management",
+      "github": "https://github.com/FabinGurung/jp-scheduling-resources-management",
+      "workflow": "Authorized Sheets Reference Sync and Publish",
+      "run": "https://github.com/FabinGurung/jp-scheduling-resources-management/actions/runs/46151413046",
+      "pages": "https://fabingurung.github.io/jp-scheduling-resources-management/",
+      "observed": "Docs runtime reconstructed; Sheets/Docs imported; deploy/readback passed",
+      "next": "Verify exact revisions against current Drive",
+      "date": "2026-11-28",
+      "revision_parity": "NOT VERIFIED"
+    },
+    {
+      "repository": "jp-drawing-coordination",
+      "github": "https://github.com/FabinGurung/jp-drawing-coordination",
+      "workflow": "CAD Plot 150 Google Docs source review",
+      "run": "https://github.com/FabinGurung/jp-drawing-coordination/actions/runs/46148034820",
+      "pages": "https://fabingurung.github.io/jp-drawing-coordination/",
+      "observed": "Run success; authenticated Docs fetch and PR skipped",
+      "next": "No import or deployment demonstrated by selected run",
+      "date": "2026-11-28",
+      "revision_parity": "NOT VERIFIED"
+    },
+    {
+      "repository": "jp-structural-analysis",
+      "github": "https://github.com/FabinGurung/jp-structural-analysis",
+      "workflow": "Publish structural website",
+      "run": "https://github.com/FabinGurung/jp-structural-analysis/actions/runs/45918235615",
+      "pages": "https://fabingurung.github.io/jp-structural-analysis/",
+      "observed": "Validate and deploy passed",
+      "next": "Drive-first runtime fetch and exact revisions unverified in selected run",
+      "date": "2026-11-28",
+      "revision_parity": "NOT VERIFIED"
+    },
+    {
+      "repository": "jp-research-lab",
+      "github": "https://github.com/FabinGurung/jp-research-lab",
+      "workflow": "Deploy JP R&D control portal",
+      "run": "https://github.com/FabinGurung/jp-research-lab/actions/runs/45941851567",
+      "pages": "https://fabingurung.github.io/jp-research-lab/",
+      "observed": "Synthetic sources read; private modular LaTeX assembled; deploy passed",
+      "next": "Exact revision parity and hydrology import open",
+      "date": "2026-11-28",
+      "revision_parity": "NOT VERIFIED"
+    },
+    {
+      "repository": "jp-study-hub",
+      "github": "https://github.com/FabinGurung/jp-study-hub",
+      "workflow": "Pages build and deployment",
+      "run": "https://github.com/FabinGurung/jp-study-hub/actions/runs/45156435376",
+      "pages": "https://fabingurung.github.io/jp-study-hub/",
+      "observed": "Build and deploy passed",
+      "next": "Run 63 evidence exists; publication and import unverified",
+      "date": "2026-11-28",
+      "revision_parity": "NOT VERIFIED"
+    },
+    {
+      "repository": "data-warehouse-random",
+      "github": "https://github.com/FabinGurung/data-warehouse-random",
+      "workflow": "Pages build and deployment",
+      "run": "https://github.com/FabinGurung/data-warehouse-random/actions/runs/46008760415",
+      "pages": "https://fabingurung.github.io/data-warehouse-random/",
+      "observed": "Build and deploy passed",
+      "next": "Dated graph census; no continuous import; sandbox",
+      "date": "2026-11-28",
+      "revision_parity": "NOT VERIFIED"
+    }
+  ],
+  "extraction": {
+    "latest_discovered_run": 63,
+    "checkpoint_date": "2026-11-27",
+    "previous_run": 62,
+    "closure": "Not verified",
+    "workstreams": [
+      [
+        "Hydrology",
+        "JP Research Lab"
+      ],
+      [
+        "Structural Engineering",
+        "JP Study Hub"
+      ],
+      [
+        "Lok Sewa",
+        "JP Study Hub"
+      ],
+      [
+        "AEC rates and specifications",
+        "JP Estimating & BOQ"
+      ]
+    ]
+  },
+  "graph": {
+    "sandbox": "https://fabingurung.github.io/data-warehouse-random/jp-graph/",
+    "tree": "https://fabingurung.github.io/data-warehouse-random/jp-drive-explorer/",
+    "status": "Prototype only; typed evidence relationships and promotion QA remain open"
+  }
+}

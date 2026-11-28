@@ -26,6 +26,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Validate the current public governance and synchronization projection
+        run: python scripts/validate_system_governance_projection.py
       - name: Validate canonical A7 registry
         run: python scripts/validate_registry.py
       - name: Validate authority and provider contracts

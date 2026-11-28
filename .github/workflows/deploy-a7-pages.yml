@@ -83,6 +83,8 @@ jobs:
         run: |
           python scripts/validate_harisharan_memory_case.py
           node --check site/assets/harisharan-cad-case.js
+      - name: Validate the current public governance and synchronization projection
+        run: python scripts/validate_system_governance_projection.py
       - name: Generate A7 projections
         run: python scripts/generate_visualizations.py --output-dir site/data --commit-sha "$GITHUB_SHA"
       - name: Validate generated projections
