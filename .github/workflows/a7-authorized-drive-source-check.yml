@@ -1,0 +1,43 @@
+name: A7 Authorized Drive Source Revision Check
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main' && github.repository == 'FabinGurung/jp-a7-system-registry'
+    environment: a7-private-source-reader
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate protected reader configuration
+        env:
+          A7_REGISTER_ID: ${{ secrets.A7_REGISTER_ID }}
+          A7_WIF_PROVIDER: ${{ secrets.A7_WIF_PROVIDER }}
+          A7_READER_SERVICE_ACCOUNT: ${{ secrets.A7_READER_SERVICE_ACCOUNT }}
+        run: |
+          test -n "$A7_REGISTER_ID" && test -n "$A7_WIF_PROVIDER" && test -n "$A7_READER_SERVICE_ACCOUNT" || { echo "Protected reader configuration missing; no source read performed"; exit 1; }
+      - name: Authenticate approved A7-only reader
+        id: auth
+        uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: ${{ secrets.A7_WIF_PROVIDER }}
+          service_account: ${{ secrets.A7_READER_SERVICE_ACCOUNT }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/spreadsheets.readonly,https://www.googleapis.com/auth/drive.metadata.readonly
+          create_credentials_file: false
+          export_environment_variables: false
+      - name: Compare stable native Sheet revision and reviewed public projection
+        env:
+          A7_REGISTER_ID: ${{ secrets.A7_REGISTER_ID }}
+          GOOGLE_OAUTH_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: python scripts/check_a7_drive_source_revision.py
