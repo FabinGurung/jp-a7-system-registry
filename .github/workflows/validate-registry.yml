@@ -26,6 +26,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Test A7 authorized source gate with synthetic private sentinels
+        run: python scripts/check_a7_drive_source_revision.py --self-test
       - name: Validate the current public governance and synchronization projection
         run: python scripts/validate_system_governance_projection.py
       - name: Validate canonical A7 registry
