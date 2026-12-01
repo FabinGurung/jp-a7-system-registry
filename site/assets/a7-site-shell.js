@@ -11,6 +11,7 @@ const routes=[
  ["developer-dock.html","Developer Dock","L1 · source files, generators and automated checks"],
  ["how-it-works.html","How It Works","Operator and developer guidance"],
  ["governance.html","Governance & Prompts","Drive-first source authority and synchronization"],
+ ["fishtail-builders.html","Fishtail Builders","Company directory and owner-folder routes"],
  ["legacy-overview.html","Classic Graph","Archived advanced graph and project matrices"],
  ["milestone.html","Milestone","Pre-Galactic release record"],
  ["visualization-workspace.html","Visualization Detail","Archived technical six-view documentation"]
@@ -27,7 +28,7 @@ function create(){
  const primary=routes.slice(0,6);
  for(const [path,label] of primary)nav.append(link(path,label,id===path));
  const more=el("details",undefined,"a7-shell-more");const sum=el("summary","More");const menu=el("div",undefined,"a7-shell-menu");
- for(const [path,label] of routes.slice(6,10))menu.append(link(path,label,id===path));
+ for(const [path,label] of routes.slice(6,11))menu.append(link(path,label,id===path));
  const explorer=el("a","01_JP Drive Explorer ↗");explorer.href="https://fabingurung.github.io/data-warehouse-random/jp-drive-explorer/";explorer.target="_blank";explorer.rel="noopener noreferrer";menu.append(explorer);
  const github=el("a","GitHub source ↗");github.href="https://github.com/FabinGurung/jp-a7-system-registry";github.target="_blank";github.rel="noopener noreferrer";menu.append(github);
  more.append(sum,menu);more.addEventListener("click",e=>{if(e.target.closest("a"))more.open=false;});
