@@ -24,7 +24,7 @@ if ids_doc.get("project_count")!=len(ids): errors.append("project identity count
 if len(ids)!=len(set(ids)): errors.append("duplicate project semantic IDs")
 if any(not isinstance(x,str) or not x.startswith("PRJ-") for x in ids): errors.append("invalid project semantic ID")
 # Enforce explicit canonical/retired alias separation and source-owner boundary.
-if ids != [f"PRJ-{i:06d}" for i in range(1,30)]: errors.append("expected 29 active semantic IDs ending at PRJ-000029")
+if ids != sorted(ids) or any(len(x)!=10 or not x[4:].isdigit() for x in ids if isinstance(x,str)): errors.append("active semantic IDs must be sorted canonical PRJ keys")
 retired=ids_doc.get("retired_project_id_aliases",[])
 aliases=[a.get("alias_project_id") for a in retired]
 if len(retired)!=1 or len(set(aliases))!=len(aliases): errors.append("retired alias registry unexpected or duplicated")
@@ -86,7 +86,7 @@ required={
 if not required.issubset(set(contract.get("required_invariants",[]))): errors.append("routing contract missing required boundaries")
 if "Retired project IDs are never active bindings or second projects; resolve them to a canonical active semantic project ID before selecting a route." not in contract.get("required_invariants",[]): errors.append("retired alias routing contract missing")
 if set(bound).intersection(aliases): errors.append("retired IDs must not be active routing bindings")
-if len(bindings)!=29: errors.append("expected 29 active project bindings")
+if len(bindings)!=len(ids): errors.append("active project bindings must match the authoritative identity roster")
 
 
 if errors:
