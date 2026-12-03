@@ -11,7 +11,7 @@
   "provider_observation": {
     "provider_readback": "PASS",
     "source": "GOOGLE_DRIVE_NATIVE_SHEETS_READ_ONLY",
-    "observed_date": "2026-10-27",
+    "observed_date": "2026-12-03",
     "canonical_29": "CONFIRMED_AI_PROJECT_IDENTITY_ROW_30",
     "retired_30": "CONFIRMED_AI_PROJECT_IDENTITY_ROW_31",
     "retired_event": "CONFIRMED_AI_PROJECT_CHANGELOG_ROW_12",
@@ -24,9 +24,10 @@
       "status": "HISTORICAL_FROZEN_NOT_LIVE_PROJECT_AUTHORITY",
       "repository_id": "REPO-000007",
       "path": "projects.csv"
-    }
+    },
+    "active_roster": "RECONCILED_32_ACTIVE_IDS_FROM_LIVE_MASTER_20261203"
   },
-  "project_count": 29,
+  "project_count": 32,
   "project_identities": [
     {
       "project_id": "PRJ-000001",
@@ -143,9 +144,21 @@
     {
       "project_id": "PRJ-000029",
       "source_record_key": "PRJ-000029"
+    },
+    {
+      "project_id": "PRJ-000031",
+      "source_record_key": "PRJ-000031"
+    },
+    {
+      "project_id": "PRJ-000032",
+      "source_record_key": "PRJ-000032"
+    },
+    {
+      "project_id": "PRJ-000033",
+      "source_record_key": "PRJ-000033"
     }
   ],
-  "rule": "A7 stores only semantic project IDs and retired-ID redirection. Exactly 29 active IDs include PRJ-000029. PRJ-000030 is a non-reusable retired alias resolving to PRJ-000029 and must never be bound as an active project. Project names, people, coordinates, status and operational master values remain in MOD-OPS-001 / private Google Drive.",
+  "rule": "A7 stores only semantic project IDs and retired-ID redirection. Active IDs match the latest authorized Drive master readback. PRJ-000030 remains a non-reusable retired alias resolving to PRJ-000029 and must never be bound as an active project. Project names, people, coordinates, status and operational master values remain in MOD-OPS-001 / private Google Drive.",
   "retired_project_id_aliases": [
     {
       "alias_project_id": "PRJ-000030",
