@@ -66,7 +66,7 @@
       "id": "sheets",
       "format": "Google Sheets / Excel (.gsheet / .xlsx)",
       "responsibility": "Operational entry, calculation and reporting",
-      "qualification": "Editable operational truth remains with the designated owning workbook/provider; derived exports do not supersede it."
+      "qualification": "Editable operational truth remains with the designated owning workbook/provider; derived exports do not supersede it. Measurement backend: entity/category tables with stable keys; project views are derived. See JP-MEAS-NORM-01."
     },
     {
       "id": "drive",
@@ -76,7 +76,7 @@
     }
   ],
   "rule_title": "Do not turn Drive folders into database tables.",
-  "rule": "Drive should be easy for humans to navigate. Do not create separate folder hierarchies merely to represent database tables, foreign keys, indexes or application modules.",
+  "rule": "Drive should be easy for humans to navigate. Do not create separate folder hierarchies merely to represent database tables, foreign keys, indexes or application modules. JP-MEAS-NORM-01: Measurement specialist LIVE Google Sheets are category/entity-keyed editable records, not duplicated project-specific engines. Keep project/source/member/level keys, revisions, geometry, parameter libraries, scenarios and quantity facts (member × scenario × measure × revision, explicit unit). Project tabs are derived views; new projects are rows. Google Docs own methods, Sheet/Doc store readable Python source with a versioned Git counterpart; authorized external runner executes and validates. GitHub owns code/contracts/tests, Actions validate source and publish, Pages and vector PDFs are public-safe/read-only projections. Preserve existing LIVE IDs, PRE/POST, specialist ownership, separate BBS and concrete QTO, and HOLD gates; never duplicate or release unverified quantities. This is an approved architecture, not migration or deployment proof.",
   "policy": "This poster describes a recommended separation, not a claim of a completed migration, linked database, implemented foreign keys, ingestion pipeline, or externally authorized change.",
   "privacy": "No private Drive identifiers, private inventory, ACL lists, confidential file names, private operational records or sensitive snapshots belong in this public curation.",
   "source_scope": "A7_ONLY_REFERENCE__OTHER_PROVIDERS_UNCHANGED"
