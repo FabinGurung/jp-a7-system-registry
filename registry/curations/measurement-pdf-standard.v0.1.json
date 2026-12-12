@@ -1,0 +1,17 @@
+{
+  "record_id": "A7-MEM-MEAS-PDF-STANDARD-001",
+  "rule": "JP-WD-01",
+  "version": "V000004",
+  "effective_date": "2026-12-12",
+  "owner": "Measurement Control Tower / Estimation; Desk custody; A7 routing",
+  "public_safe": true,
+  "domain_authority": false,
+  "title": "Measurement PDF presentation and direct-access delivery",
+  "acceptance": [
+    "One combined multi-page vector PDF per structure/trade and storey, opening with indexed dimensioned plan(s) and colour-coded quantities, legend and consolidated tables.",
+    "Separate BBS and concrete QTO summaries; concrete volume, cement bags, sand, aggregate, water where approved factors exist.",
+    "One legible member/zone-specific sheet per identified member; preserve geometry, levels, marks, units and deductions; use multiple pages when crowded.",
+    "Directly viewable standalone PDFs in normal Drive folders; no ZIP field-delivery bundles. Stable, verified links; retain old editions privately.",
+    "Reconcile current native owner Sheets, original drawings, AAD and verified project-specific SAR; separate assumptions and approval; no procurement or construction release inferred."
+  ]
+}
