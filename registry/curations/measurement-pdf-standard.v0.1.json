@@ -16,7 +16,7 @@
   ],
   "current_owner_protocol": {
     "rule": "JP-MEAS-SD-01",
-    "version": "V000001",
+    "version": "V000002",
     "effective_date": "2026-12-13",
     "title": "Storey-wise Measurement & Material Delivery",
     "procedure": "https://github.com/FabinGurung/jp-estimating-and-boq/blob/research/open-estimation-engine-v0.1/docs/MEASUREMENT_STOREY_DELIVERY_V1.md",
@@ -27,7 +27,11 @@
       "procurement_approval",
       "construction_release",
       "BOQ_admission"
-    ]
+    ],
+    "reproduction_contract": "https://github.com/FabinGurung/jp-estimating-and-boq/blob/research/open-estimation-engine-v0.1/docs/MEASUREMENT_PDF_REPRODUCTION_V2.md",
+    "layout_json": "https://github.com/FabinGurung/jp-estimating-and-boq/blob/research/open-estimation-engine-v0.1/templates/measurement-delivery/v2/layout.json",
+    "reference_policy": "Private native Measurement Control Protocol routes to actual reference PDFs and generators; public Pages contains no client data.",
+    "prior_release": "https://github.com/FabinGurung/jp-estimating-and-boq/releases/tag/measurement-storey-delivery-v1.0.0-review"
   },
   "separate_execution_protocol": {
     "rule": "JP-WD-01",
