@@ -177,3 +177,7 @@ For `MOD-STRUCT-001`, the user-confirmed [Drive-first specialist control](../reg
 ## Measurement PDF presentation and direct-access standard — 12 December 2026
 
 User-approved JP-WD-01 V000004; public-safe pointer `A7-MEM-MEAS-PDF-STANDARD-001` in `registry/curations/measurement-pdf-standard.v0.1.json`, rendered at `memory-wall.html#measurement-pdf-standard`. Summary-first combined vector report, legible keyed member/zone pages, BBS separate from concrete QTO with material quantities, direct PDF files in ordinary folders rather than ZIP field deliverables. Use current owner Sheets and verified drawings/AAD/SAR, preserve stable IDs, source revisions, private permissions and release restrictions. No project data or private Drive links in public Git. The measurement owners retain calculation/design authority; A7 remembers the reusable presentation rule only.
+
+## CAD project handover — 13 December 2026
+
+JP-AAD-NEW-01 and JP-AAD-RECON-01 V000001 are CAD-owned protocols registered in the native A7 catalogue. See [Memory Wall](../site/memory-wall.html#cad-project-handover), [CAD owner handover guide](https://fabingurung.github.io/jp-drawing-coordination/memory-wall/#project-handover), and [accepted engine release](https://github.com/FabinGurung/jp-drawing-coordination/releases/tag/v0.5.0-m01-rc.1). Read the owner-native current instructions via A7; preserve IDs, revisions and engineering HOLD, distinguish software acceptance from project parity, and keep BBS and concrete QTO separate. No private source identifiers in public Git.
